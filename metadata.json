@@ -1,0 +1,6 @@
+{
+  "name": "Manajemen Keuangan Multi-Dompet",
+  "description": "Aplikasi pencatatan keuangan personal berbasis multi-dompet dengan pendekatan Mobile-First yang adaptif dan presisi.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
